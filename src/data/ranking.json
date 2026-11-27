@@ -35,7 +35,7 @@
   "entries": [
     {
       "playerId": "Ryd165qsylQAQ",
-      "playerName": "清水颜蓝",
+      "playerName": "qsylQAQ",
       "recordedAt": "2026-11-06T17:05:48+08:00",
       "videoUrl": "https://bilibili.com/BV19i4z6KEWf",
       "scores": [
@@ -48,7 +48,7 @@
     },
     {
       "playerId": "Eyvind000",
-      "playerName": "BestNiiik",
+      "playerName": "KC",
       "recordedAt": "2026-11-15T15:16:23+08:00",
       "videoUrl": "https://bilibili.com/BV1HNsn6oEy5",
       "scores": [
@@ -81,6 +81,19 @@
         10001420,
        9992407,
        9994626
+      ],
+      "review": false,
+      "note": ""
+    },
+    {
+      "playerId": "wazia",
+      "playerName": "wazia_koishi",
+      "recordedAt": "2026-11-25T21:22:49+08:00",
+      "videoUrl": "https://www.bilibili.com/video/BV1zxyrzkEHE",
+      "scores": [
+        10001424,
+       9977096,
+       10001417
       ],
       "review": false,
       "note": ""
