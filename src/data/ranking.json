@@ -92,8 +92,21 @@
       "videoUrl": "https://www.bilibili.com/video/BV1zxyrzkEHE",
       "scores": [
         10001424,
-       9977096,
-       10001417
+        9977096,
+        10001417
+      ],
+      "review": false,
+      "note": ""
+    },
+    {
+      "playerId": "Yuci0507",
+      "playerName": "06天才辅",
+      "recordedAt": "2026-11-28T00:31:03+08:00",
+      "videoUrl": "https://www.bilibili.com/video/BV1LV1tzTEsw",
+      "scores": [
+        10001429,
+        9995495,
+        10001452
       ],
       "review": false,
       "note": ""
