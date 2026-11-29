@@ -110,6 +110,19 @@
       ],
       "review": false,
       "note": ""
+    },
+    {
+      "playerId": "hephyhy",
+      "playerName": "hephyhy",
+      "recordedAt": "2026-11-28T10:30:23+08:00",
+      "videoUrl": "https://www.bilibili.com/video/BV1Eb1Kz2EU7",
+      "scores": [
+        9962967,
+        9921864,
+        9936652
+      ],
+      "review": false,
+      "note": ""
     }
   ]
 }
