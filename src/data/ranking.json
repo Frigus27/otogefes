@@ -123,6 +123,19 @@
       ],
       "review": false,
       "note": ""
+    },
+    {
+      "playerId": "RetributionX",
+      "playerName": "Nebula_星云",
+      "recordedAt": "2026-11-29T16:06:37+08:00",
+      "videoUrl": "https://www.bilibili.com/video/BV1mm1LzsEh2/",
+      "scores": [
+        10001403,
+        10001581,
+        9967304
+      ],
+      "review": false,
+      "note": ""
     }
   ]
 }
